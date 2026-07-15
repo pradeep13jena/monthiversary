@@ -48,7 +48,7 @@ const THEME = {
     fonts: {
         heading: "'DM Serif Display', serif",
         body: "'Poppins', sans-serif",
-        letter: "'Caveat', cursive"
+        letter: "'Cormorant Garamond', serif"
     }
 };
 
@@ -75,35 +75,35 @@ const CHAPTER_TITLES = [
 const QUIZ = [
     {
         question: "Where was our first sneaky kiss?",
-        options: ["Behind the bus", "Rickshaw", "Staircase", "My home"],
+        options: ["Your House", "My House", "Staircase", "Rmall", "Gully"],
         answer: 0,
-        success: "I still smile every time I think about it. ❤️"
+        success: "🥹 You remembered. I still smile every time that memory sneaks into my head. Who would've thought one little kiss would become the beginning of our favorite story? ❤️"
     },
     {
-        question: "Who is more stubborn?",
-        options: ["You", "Me", "Both of us"],
+        question: "Who kissed first?",
+        options: ["You", "Me"],
         answer: 0,
-        success: "You'll never admit it... but we both know the answer. 😂❤️"
+        success: "💋 Exactly! You made the first move... and I'm so glad you did. I don't think either of us knew that moment would change everything. ❤️"
     },
     {
-        question: "Who falls asleep first?",
+        question: "Who confessed first?",
         options: ["You", "Me"],
         answer: 1,
-        success: "Every. Single. Time. 😴❤️"
+        success: "❤️ Correct! I said it first... but falling for you was the easiest thing I've ever done. Looking back, I'd confess to you all over again."
     },
     {
         question: "Who loves more?",
         options: ["You ❤️", "Me ❤️", "We both do ❤️"],
-        answer: null,     // any answer is right
+        answer: null,
         special: true,
-        success: "I hope we spend our whole lives trying to out-love each other."
+        success: "❤️ There isn't a right answer. I just hope we spend our whole lives trying to out-love each other. That's a competition I never want either of us to lose."
     },
     {
         question: "Who's prettier?",
         options: ["Me", "You"],
         answer: 1,
-        shakeWrong: true, // the wrong option refuses to be picked
-        success: "Correct. Not even close. ❤️"
+        shakeWrong: true,
+        success: "✨ Finally! Correct. Not even close. You're the prettiest girl in my world... and I hope you never forget that. ❤️"
     }
 ];
 
@@ -113,18 +113,68 @@ const QUIZ = [
 /* -------------------------------------------------------------------------- */
 
 const MEMORIES = [
-    { icon: "🚍", title: "Behind The Bus",   text: "I still remember waiting behind the bus just to steal a few extra minutes with you." },
-    { icon: "🛺", title: "Rickshaw",         text: "That rickshaw ride ended way too quickly." },
-    { icon: "🪜", title: "The Staircase",    text: "Who knew a staircase could become one of my favorite places?" },
-    { icon: "🏠", title: "Home",             text: "Every time you came over, home felt a little warmer." },
-    { icon: "🏍️", title: "Bike Rides",       text: "I don't think we've ever finished a bike ride without stealing another kiss." },
-    { icon: "😂", title: "Your Laugh",       text: "One of my favorite sounds in the entire world is your laugh." },
-    { icon: "🤍", title: "My Baby",          text: "Every time you call me 'my baby', my heart quietly melts." },
-    { icon: "💋", title: "Five More Kisses", text: "Somehow every goodbye becomes five more kisses." },
-    { icon: "✨", title: "The Soul",         text: "You once told me I was the soul of this relationship. I don't think you realize how much that meant to me." },
-    { icon: "🌸", title: "Ordinary Days",    text: "You somehow make even the most ordinary days feel special." },
-    { icon: "☀️", title: "Your Smile",       text: "I don't remember every day. But I remember how you made me feel." },
-    { icon: "❤️", title: "Home",             text: "My favorite place has never really been a place. It's always been wherever you are." }
+
+    {
+        icon: "❤️",
+        title: "Our First Month",
+        text: "I'll never forget our first month anniversary. We twinned in our red shirts, and hearing you sing 'Dear Diary, I Met a Boy' is a memory I'll always keep close to my heart."
+    },
+    {
+        icon: "🏍️",
+        title: "The Sahad Ride",
+        text: "Remember the day I went to Sahad to bring Rakesh's bike? We spent almost the entire day talking, and I don't think either of us realized we'd never stop after that."
+    },
+    {
+        icon: "😂",
+        title: "The Sit-ups",
+        text: "Remember when you got mad at me and made me do sit-ups? I still can't believe I actually did them... although I'd probably do them all over again just to make you smile."
+    },
+    {
+        icon: "🛺",
+        title: "Seven More Minutes",
+        text: "After we made out, I remember resting my head on you in the rickshaw while we talked about us. It was one of those conversations that stays with you. The next day, you told me it was your 'last seven minutes'... and somehow those seven minutes became one of my favorite memories with you."
+    },
+    {
+        icon: "🪜",
+        title: "The Staircase",
+        text: "The staircase... our hearts were pounding so fast it felt like someone would definitely catch us. Looking back now, it's honestly one of the funniest memories we have."
+    },
+    {
+        icon: "🌧️",
+        title: "The Rain",
+        text: "I still remember coming back from Igatpuri completely soaked. The rain didn't matter. I was just excited that I'd still get to see you that day."
+    },
+    {
+        icon: "🏍️",
+        title: "Bike Rides",
+        text: "I don't think we've ever finished a bike ride without stealing at least one kiss. At this point, I'd be disappointed if we did."
+    },
+    {
+        icon: "🤍",
+        title: "My Baby",
+        text: "Every time you call me 'my baby', I smile like an idiot. I don't think that'll ever change."
+    },
+    {
+        icon: "😂",
+        title: "Your Laugh",
+        text: "One of my favorite sounds in the whole world is your laugh. If I can make you laugh, I already know it's been a good day."
+    },
+    {
+        icon: "✨",
+        title: "The Soul",
+        text: "You once told me I was the soul of this relationship. I don't think you realize how often I think about those words."
+    },
+    {
+        icon: "🌸",
+        title: "Ordinary Days",
+        text: "You somehow have this magic of turning the most ordinary days into memories I'll never want to forget."
+    },
+    {
+        icon: "❤️",
+        title: "Home",
+        text: "My favorite place has never really been a place since I met you. It's always been wherever you are."
+    }
+
 ];
 
 
