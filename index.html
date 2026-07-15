@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Story ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/animations.css" />
+<link rel="stylesheet" href="css/letter.css" />
+</head>
+<body>
+
+<!-- ambient floating hearts -->
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<!-- days-together badge -->
+<div class="badge" id="badge">counting…</div>
+
+<!-- chapter progress ribbon -->
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- every chapter is an empty <section>; its JS module fills it in -->
+<main id="book">
+    <section class="screen active" id="screen-cover"></section>
+    <section class="screen" id="screen-beginning"></section>
+    <section class="screen" id="screen-silly"></section>
+    <section class="screen" id="screen-quiz"></section>
+    <section class="screen" id="screen-memories"></section>
+    <section class="screen" id="screen-kisses"></section>
+    <section class="screen" id="screen-letter"></section>
+    <section class="screen" id="screen-next"></section>
+</main>
+
+<!-- P.S. corner note (revealed at the very end) -->
+<div class="ps" id="ps"></div>
+
+<!-- data first, then feature modules, then the orchestrator last -->
+<script src="js/data.js"></script>
+<script src="js/hearts.js"></script>
+<script src="js/situpGame.js"></script>
+<script src="js/whackHeart.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/memoryMachine.js"></script>
+<script src="js/kissCounter.js"></script>
+<script src="js/letter.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

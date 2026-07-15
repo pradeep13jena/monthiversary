@@ -1,0 +1,61 @@
+/* ==========================================================================
+   OUR STORY ❤️  —  animations.css
+   Shared keyframes used across chapters.
+   ========================================================================== */
+
+/* ambient floating hearts */
+@keyframes float{
+  0%   { transform:translateY(0) rotate(0deg);      opacity:0; }
+  12%  { opacity:.55; }
+  100% { transform:translateY(-116vh) rotate(22deg); opacity:0; }
+}
+
+/* screen / element entrance */
+@keyframes fadeUp{
+  from{ opacity:0; transform:translateY(18px); }
+  to  { opacity:1; transform:translateY(0); }
+}
+
+/* cards & polaroids landing */
+@keyframes cardIn{
+  from{ opacity:0; transform:translateY(24px) rotate(-1.5deg) scale(.96); }
+  to  { opacity:1; transform:translateY(0)    rotate(-1.5deg) scale(1); }
+}
+
+/* wrong-answer shake */
+@keyframes shake{
+  0%,100%{ transform:translateX(0); }
+  20%{ transform:translateX(-6px); }
+  40%{ transform:translateX(6px); }
+  60%{ transform:translateX(-4px); }
+  80%{ transform:translateX(4px); }
+}
+
+/* heart-catch pop */
+@keyframes popIn{
+  0%{ transform:scale(0); }
+  100%{ transform:scale(1); }
+}
+
+/* kiss-counter flying heart */
+@keyframes flyUp{
+  0%  { transform:translate(0,0) scale(1);      opacity:1; }
+  100%{ transform:translate(var(--dx,0), -120px) scale(1.6); opacity:0; }
+}
+
+/* gentle heartbeat for the cover seal */
+@keyframes beat{
+  0%,100%{ transform:scale(1); }
+  50%{ transform:scale(1.05); }
+}
+
+/* confetti fall */
+@keyframes confettiFall{
+  to{ transform:translateY(106vh) rotate(540deg); opacity:.25; }
+}
+
+/* letter typing caret */
+@keyframes caretBlink{
+  0%,100%{ opacity:1; }
+  50%{ opacity:0; }
+}
